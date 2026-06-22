@@ -1,0 +1,6 @@
+{
+  "name": "Productivity & Task Management Planner",
+  "description": "Premium full-featured SaaS task optimizer containing dynamic dashboard metrics, interactive monthly calendars, automated drag-and-drop reordering, keyboard shortkeys, bulk selections, and offline state cache syncing.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

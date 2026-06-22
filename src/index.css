@@ -1,0 +1,59 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap');
+@import "tailwindcss";
+
+@variant dark (&:where(.dark, .dark *));
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Space Grotesk", sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+
+  /* Custom Sage, Olive and Forest Green Color Palette as requested in the image */
+  --color-sage-50: #f4f6f4;
+  --color-sage-100: #e4ebe4;
+  --color-sage-200: #c9dacb;
+  --color-sage-300: #a4bfa7;
+  --color-sage-400: #7d9e80;
+  --color-sage-500: #5f7e62;
+  --color-sage-600: #49634b;
+  --color-sage-700: #3b503d;
+  --color-sage-800: #2d3e2f;
+  --color-sage-900: #1c271e;
+  --color-sage-950: #0f1610;
+
+  --color-forest-50: #f1f6f2;
+  --color-forest-100: #e0ece3;
+  --color-forest-200: #c1dad0;
+  --color-forest-300: #9cb1a6;
+  --color-forest-400: #71897c;
+  --color-forest-500: #566c60;
+  --color-forest-600: #405248;
+  --color-forest-700: #2e3c35;
+  --color-forest-800: #1b2621;
+  --color-forest-900: #111a16;
+  --color-forest-950: #080f0c;
+
+  --color-cream-50: #fafbf9;
+  --color-cream-100: #f2f5f1;
+  --color-cream-200: #e6ebdf;
+}
+
+/* Custom scrollbar styles */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #cbd5e1;
+  border-radius: 9999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #94a3b8;
+}
+
